@@ -1,18 +1,18 @@
 # Dead Trigger
-Credit to Madfinger Studios. for making the game.
-Credit to Virjoinga for decompiling the game.
+Credit to Madfinger Studios. for making the game.   
+Credit to Virjoinga for decompiling the game.   
 (This project is AI assisted)
 
 ## Controls
-left analog - move
-right analog - look
-L - aim
-R - shoot
-triangle - change weapons
-square - reload
-circle - i forgot
-dpad - i forgot
-start - pause
+left analog - move   
+right analog - look   
+L - aim   
+R - shoot   
+triangle - change weapons   
+square - reload   
+circle - i forgot   
+dpad - i forgot   
+start - pause   
 
 ## Installation
 
